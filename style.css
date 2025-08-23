@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+section {
+  width: 100%;
+  padding: 40px 0;
+}
+
+button {
+  background-color: #3882f6;
+  color: #fff;
+  font-weight: 700;
+  padding: 6px 20px;
+  border: none;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: 900;
+}
+
+h2 {
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 30px;
+}
+
+h5 {
+  font-size: 18px;
+}
+
+quote {
+  font-size: 26px;
+  font-style: italic;
+  margin-bottom: 12px;
+  display: block;
+}
+
+h2, quote {
+  color: #1f2937;
+}
+
+section > div {
+  width: 70%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+#header,
+#headline,
+#footer{
+  background-color: #1f2937;
+}
+
+#header {
+  display: block;
+  padding: 16px 0;
+}
+
+#headline {
+  display: flex;
+}
+
+#information {
+  display: block;
+}
+
+#full-gray {
+  background-color: #e5e7eb;
+  padding: 100px 0;
+  text-align: justify;
+}
+
+#blue-box {
+  display: flex;
+  background-color: #3882f6;
+  justify-content: space-around;
+  padding: 18px 40px;
+}
+
+#footer {
+  text-align: center;
+  padding: 18px 0;
+}
+
+.logo, #headline h1, #blue-box > *, #footer {
+  color: #f9faf8;
+}
+
+#header a, #headline p {
+  color: #e5e7eb;
+  font-size: 18px;
+}
+
+.logo {
+  font-size: 24px;
+}
+
+.clear {
+  border: 2px solid #f9faf8;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.round {
+  border-radius: 8px;
+}
+
+.top ul {
+  display: flex;
+  gap: 12px;
+}
+
+.content {
+  display: flex;
+  gap: 20px;
+}
+
+.content div {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+#information div {
+  text-align: center;
+}
+
+.cards {
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+.cards li {
+  width: 150px;
+}
+
+.info-card {
+  border: 3px solid #3882f6;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+  height: 150px;
+  width: 150px;
+}
+
+.quote {
+  width: 50%;
+}
+
+.quote p { 
+  text-align: right;
+}
+
+#blue-box p {
+  font-size: 14px;
+  font-weight: 200;
+}
+
